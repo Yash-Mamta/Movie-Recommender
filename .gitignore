@@ -4,3 +4,5 @@ __pycache__/
 venv/
 .streamlit/secrets.toml
 .env
+chat_history.json
+chat_history.tmp
